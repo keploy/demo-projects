@@ -16,6 +16,7 @@ server (port 5000) wired with the Keploy SDK's dedup middleware
 git clone https://github.com/keploy/demo-projects.git && cd demo-projects/projects/javaScript
 npm install
 node server.js
+# in another terminal:
 curl http://localhost:5000/animals
 ```
 
@@ -24,6 +25,7 @@ curl http://localhost:5000/animals
 ```bash
 sudo keploy record -c "node server.js"
 curl http://localhost:5000/animals   # in another terminal, while recording
+# Ctrl+C in the recording terminal to stop recording, then:
 sudo keploy test -c "node server.js" --delay 10
 ```
 

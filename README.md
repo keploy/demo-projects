@@ -25,7 +25,7 @@ playground container: exec into it and run whichever app you want.
 
 ```bash
 docker build -t keploy-demo -f projects/Dockerfile projects/
-docker run -it --rm keploy-demo
+docker run -it --rm -p 127.0.0.1:5000:5000 keploy-demo
 ```
 
 Note the Go builder stage pins `golang:1.18` and the Python stage

@@ -14,6 +14,7 @@ Flask server (port 5000) with an OpenAPI `schema.json` ("Animal API").
 git clone https://github.com/keploy/demo-projects.git && cd demo-projects/projects/python
 pip install -r requirements.txt
 python main.py
+# in another terminal:
 curl http://localhost:5000/animals
 ```
 
@@ -22,6 +23,7 @@ curl http://localhost:5000/animals
 ```bash
 sudo keploy record -c "python main.py"
 curl http://localhost:5000/animals   # in another terminal, while recording
+# Ctrl+C in the recording terminal to stop recording, then:
 sudo keploy test -c "python main.py" --delay 10
 ```
 

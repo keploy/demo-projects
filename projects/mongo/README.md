@@ -15,7 +15,7 @@ Cow/domestic documents) on container start.
 ```bash
 git clone https://github.com/keploy/demo-projects.git && cd demo-projects/projects/mongo
 docker build -f dockerfile-mongo -t keploy-demo-mongo .
-docker run -d --name keploy-demo-mongo -p 27017:27017 keploy-demo-mongo
+docker run -d --name keploy-demo-mongo -p 127.0.0.1:27017:27017 keploy-demo-mongo
 ```
 
 Then apply it under your app with Keploy as usual, for example:

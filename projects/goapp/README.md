@@ -14,6 +14,7 @@ server (port 5000) with an OpenAPI schema (`schema.json`, "Animal API").
 git clone https://github.com/keploy/demo-projects.git && cd demo-projects/projects/goapp
 go mod download
 go run .
+# in another terminal:
 curl http://localhost:5000/animals
 ```
 
@@ -22,6 +23,7 @@ curl http://localhost:5000/animals
 ```bash
 sudo keploy record -c "go run ."
 curl http://localhost:5000/animals   # in another terminal, while recording
+# Ctrl+C in the recording terminal to stop recording, then:
 sudo keploy test -c "go run ." --delay 10
 ```
 
